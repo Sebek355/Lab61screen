@@ -13,12 +13,12 @@ Repozytorium zawiera dwa warianty architektoniczne aplikacji:
 ### Wariant 1: Dwie aktywności (`MainActivity` + `MainActivity2`)
 | Ekran wyboru stref | Ekran zegarów |
 | :---: | :---: |
-| <img src="screenshots/wybor.png" width="280" alt="Ekran wyboru stref - dwie aktywności"> | <img src="screenshots/powyborze.png" width="280" alt="Ekran zegarów - dwie aktywności"> |
+| <img src="wybor.png" width="280" alt="Ekran wyboru stref - dwie aktywności"> | <img src="powyborze.png" width="280" alt="Ekran zegarów - dwie aktywności"> |
 
 ### Wariant 2: Jedna aktywność (`MainActivity` + Navigation 3)
 | Ekran wyboru stref | Ekran zegarów |
 | :---: | :---: |
-| <img src="screenshots/wybor1main.png" width="280" alt="Ekran wyboru stref - Navigation 3"> | <img src="screenshots/powyborze1main.png" width="280" alt="Ekran zegarów - Navigation 3"> |
+| <img src="wybor1main.png" width="280" alt="Ekran wyboru stref - Navigation 3"> | <img src="powyborze1main.png" width="280" alt="Ekran zegarów - Navigation 3"> |
 
 ---
 
